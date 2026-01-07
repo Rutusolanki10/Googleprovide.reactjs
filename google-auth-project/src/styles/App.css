@@ -1,0 +1,158 @@
+/* ===== GLOBAL RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== BODY STYLING ===== */
+body {
+  font-family: "Inter", sans-serif; /* professional font */
+  background: linear-gradient(135deg, #ffd8a8 0%, #ffb74d 80%); /* lighter orange */
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== APP CONTAINER ===== */
+.app-container {
+  background: #ffffff;
+  width: 100%;
+  max-width: 450px;
+  padding: 30px;
+  border-radius: 14px; /* smoother rounding */
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.13);
+  text-align: center;
+  animation: fadeIn 0.6s ease-out;
+}
+
+/* simple fade-in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== HEADER ===== */
+h2 {
+  color: #e65c00;
+  margin-bottom: 12px;
+  font-size: 28px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ===== BUTTON: GOOGLE ===== */
+.google-btn {
+  background: white;
+  border: 2px solid #ff9f4a;
+  color: #ff9f4a;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 18px;
+  transition: 0.3s ease;
+}
+
+.google-btn img {
+  width: 22px;
+  height: 22px;
+}
+
+.google-btn:hover {
+  background: #ff9f4a;
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* ===== FORM INPUTS ===== */
+.auth-form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 14px;
+  border: 1.8px solid #ddd;
+  border-radius: 8px; /* more rounded */
+  font-size: 15px;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* glow effect on focus (based on subtle CSS glow border examples) */
+.auth-form input:focus {
+  border-color: #ff9f4a;
+  box-shadow: 0 0 8px rgba(255, 159, 74, 0.5); /* glowing on focus */
+  outline: none;
+}
+
+/* ===== FORM BUTTON ===== */
+.auth-form button {
+  background: #ff9f4a;
+  color: white;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: 0.3s ease, transform 0.2s ease;
+}
+
+.auth-form button:hover {
+  background: #ff8c1a;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== SWITCH TEXT ===== */
+.switch-text {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #444;
+}
+
+.switch-text span {
+  color: #ff9f4a;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* ===== USER PROFILE ===== */
+.user-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.user-card img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+}
+
+.user-card button {
+  background: #ff9f4a;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: 0.3s ease, transform 0.2s ease;
+}
+
+.user-card button:hover {
+  background: #ff8c1a;
+  transform: translateY(-2px);
+}
+ 
